@@ -1,0 +1,28 @@
+# --- secrets: never commit the real key pool configuration ---
+keys.json
+
+# --- runtime state written next to the config file ---
+usage.jsonl
+keypool.log
+# Non-secret view preferences (range / by-model / account scope). Written next
+# to keys.json by the admin endpoint; never committed, never key material.
+view-preferences.json
+.view-preferences.json.*.tmp
+*.log
+
+# --- local artifacts (paid smoke-test outputs, ad-hoc analysis scripts; never commit) ---
+/artifacts/
+
+# --- local tooling ---
+node_modules/
+.DS_Store
+Thumbs.db
+
+# --- secrets & local copies: never commit ---
+.env
+.env.*
+*.pem
+*.key
+keys-before-*.json
+*.sum.json
+usage-archive-*

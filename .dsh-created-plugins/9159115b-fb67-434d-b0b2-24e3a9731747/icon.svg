@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M7 11C7 8.23858 11.5817 6 17.25 6C22.9183 6 27.5 8.23858 27.5 11V22C27.5 24.7614 22.9183 27 17.25 27C11.5817 27 7 24.7614 7 22V11Z" fill="url(#qianwen-pool-gradient)"/>
+  <path d="M7.5 11C7.5 13.4853 11.8904 15.5 17.25 15.5C22.6096 15.5 27 13.4853 27 11M7.5 16.5C7.5 18.9853 11.8904 21 17.25 21C19.6664 21 21.8707 20.6448 23.6096 20.0385" stroke="#EAF3FF" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M24.5 15.25C24.5 13.3553 25.9804 12 28 12C30.0196 12 31.5 13.3553 31.5 15.25C31.5 17.75 28.7 17.404 28.7 20" stroke="#67C7FE" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="28.7" cy="23.6" r="1.45" fill="#67C7FE"/>
+  <defs>
+    <linearGradient id="qianwen-pool-gradient" x1="9" y1="7" x2="25" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+  </defs>
+</svg>

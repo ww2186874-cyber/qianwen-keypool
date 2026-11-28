@@ -1,0 +1,4 @@
+# Normalize every tracked text file to LF so a fresh build is byte-identical
+# to the committed artifact (core.autocrlf=true would otherwise rewrite the
+# working tree to CRLF and change the generated client.js bytes).
+* text=auto eol=lf

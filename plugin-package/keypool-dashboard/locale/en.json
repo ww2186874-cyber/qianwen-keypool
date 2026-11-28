@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qianwen key pool",
+    "description": "Opens the pool management page from the left sidebar for the local keypool gateway: one row per dynamic account with in-use and preferred markers, status, concurrency, token totals, and a prominently labeled balance estimate. Two global cards (total estimated balance and total spending) sit above a today/7-day/30-day spending bar chart with its own account filter, a Spending/Tokens bar-metric switch and an optional stacked-by-billed-model view (top five plus other), followed by a year-long tokens heatmap; both charts cover all accounts or one account (archived history included) and both list each model's spending plus its total tokens in the hover/focus detail (the heatmap keeps the daily top twelve plus an other row). The spending range, the by-model mode, the bar metric and both account scopes are persisted by the gateway and restored after reopening the panel, refreshing, or restarting DSH. Supports adding accounts, drag reordering, a right-click menu for enable/disable, mark-exhausted and calibration, plus in-place balance calibration. Balance-exhausted accounts can be inspected, calibrated, and restored. A missing gateway is reported as disconnected, and estimates are never presented as real balance queries.",
+    "detail": "docs/DETAIL.md"
+  }
+}

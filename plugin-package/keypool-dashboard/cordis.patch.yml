@@ -1,0 +1,10 @@
+[
+  {
+    "insert": [
+      {
+        "id": "keypool-dashboard:dashboard",
+        "name": "keypool-dashboard"
+      }
+    ]
+  }
+]

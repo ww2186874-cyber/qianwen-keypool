@@ -1,0 +1,16 @@
+{
+  "upstream": "https://maas.qianwenaiapi.com",
+  "port": 8788,
+  "healthCheckIntervalMs": 600000,
+  "maxAttempts": 3,
+  "requestBodyLimitBytes": 67108864,
+  "connectTimeoutMs": 10000,
+  "responseHeaderTimeoutMs": 120000,
+  "idleTimeoutMs": 180000,
+  "cooldownBaseMs": 60000,
+  "cooldownMaxMs": 600000,
+  "modelPrices": [],
+  "keys": [
+    { "id": "account-a", "name": "我的号", "key": "sk-ws-REPLACE-1", "enabled": true, "archived": false, "archiveReason": null, "archivedAt": null }
+  ]
+}
